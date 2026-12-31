@@ -195,3 +195,7 @@ python3 -m unittest discover -s tests -v
 仅为研究工具，**不构成法律意见**。搜索索引只是线索：引用前务必回官方源（gesetze-im-internet.de、EUR-Lex/CELLAR、法院/机关原文）核对版本与日期。MIT 许可证仅涵盖本项目原创代码与文档，第三方数据仍受其自身条款约束（ODbL、2011/833/EU、§ 5 UrhG）。
 
 当前版本 0.1.0。欢迎 Issues 与 Pull Requests。
+
+## Glama
+
+Listed on [Glama MCP servers](https://glama.ai/mcp/servers/pesyou-droid/german-legal-data-tools) — browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
