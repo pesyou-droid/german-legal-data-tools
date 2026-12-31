@@ -199,3 +199,7 @@ python3 -m unittest discover -s tests -v
 ## Glama
 
 Listed on [Glama MCP servers](https://glama.ai/mcp/servers/pesyou-droid/german-legal-data-tools) — browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
+## Paid toolkit
+
+Need the applied layer? The [German Labour & Privacy Toolkit: AÜG + GDPR](https://www.agensi.io/skills/german-labour-privacy-toolkit-a-g-gdpr) on Agensi adds the AÜG supplier audit playbook, GDPR enforcement patterns from 124 regulator cases, and ready templates (supplier register, audit report, 15-point self-check).
