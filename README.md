@@ -1,3 +1,5 @@
+[![tests](https://github.com/pesyou-droid/german-legal-data-tools/actions/workflows/tests.yml/badge.svg)](https://github.com/pesyou-droid/german-legal-data-tools/actions/workflows/tests.yml)
+
 # German Legal Data Tools｜德国法律数据工具
 
 [English](#english) · [中文](#中文)
