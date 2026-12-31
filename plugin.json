@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "german-legal-data-tools",
+  "version": "0.1.0",
+  "description": "German and EU legal data from free official/open sources: federal law text (gesetze-im-internet.de), EU law by CELEX (EUR-Lex/CELLAR), German case search (Open Legal Data). MCP, CLI and portable skill.｜德国与欧盟法律数据工具：联邦法律现行全文、欧盟法 CELEX 检索、德国判例搜索，支持 MCP、命令行与可移植技能。",
+  "author": {
+    "name": "pesyou-droid"
+  },
+  "license": "MIT",
+  "keywords": [
+    "German law",
+    "EUR-Lex",
+    "CELLAR",
+    "Open Legal Data",
+    "gesetze-im-internet",
+    "legal research",
+    "MCP",
+    "OSINT"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "German Legal Data Tools｜德国法律数据工具",
+        "shortDescription": "German/EU legal sources｜德国与欧盟法律数据源",
+        "longDescription": "Retrieve current German federal law text, EU law metadata/full text by CELEX, and German court decisions from free official/open sources, with version and attribution metadata for auditable citations.｜从免费官方与开放数据源检索德国联邦法律现行全文、欧盟法（CELEX）及德国判例，附版本与署名信息，便于核查引用。",
+        "developerName": "pesyou-droid",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "assets/icon.svg",
+        "composerIcon": "assets/icon.svg",
+        "defaultPrompt": [
+          "查一下 AÜG 第 1 条的现行条文。",
+          "Look up CELEX 32016R0679 and German cases on Arbeitnehmerüberlassung."
+        ]
+      }
+    }
+  }
+}
